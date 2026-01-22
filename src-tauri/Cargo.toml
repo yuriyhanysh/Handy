@@ -95,6 +95,10 @@ windows = { version = "0.61.3", features = [
 [target.'cfg(target_os = "macos")'.dependencies]
 tauri-nspanel = { git = "https://github.com/ahkohd/tauri-nspanel", branch = "v2.1" }
 
+[patch.crates-io]
+# Temporary until tauri-apps/tao#1055 is merged (backported to v0.34.5).
+tao = { git = "https://github.com/yuriyhanysh/tao", rev = "6197c076eed7faaf871884686fdf34bc9e57c448" }
+
 [profile.release]
 lto = true
 codegen-units = 1
